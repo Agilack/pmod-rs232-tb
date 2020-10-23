@@ -4,9 +4,18 @@ PMOD RS232
 This project is a small circuit (PMOD form factor) that allow to adapt UART
 signals to an RS232 port.
 
-![Kicad 3D preview](doc/kicad-3d.png)
+![Board rev 1](doc/pcb-rev1-top.jpg)
 
-![Routing preview](doc/kicad-routing.png)
+Designed with Kicad
+-------------------
+
+This board has been designed using Kicad 5.0.2
+For a better compatibility and a simplified distribution of this project, all
+schematics components are available into a custom project library. It's the
+same for board footprints that have been saved into a custom library.
+
+![SCH](doc/kicad-sch.png) | ![BRD](doc/kicad-routing.png)
+------------------------- | -------------------------
 
 License
 -------
